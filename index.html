@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page index">
+  <nav class="crumb"><a href="https://jxb1st.github.io/co-evolving-panel/">Co-evolving panel</a></nav>
+
+  <header class="exp-header">
+    <aside class="note" id="experiment-count">Loading the list.</aside>
+    <h1>Experiments</h1>
+  </header>
+
+  <ol class="entries" id="experiment-grid" aria-live="polite">
+    <noscript>
+      <li class="error-state">
+        <strong>JavaScript is required</strong>
+        The list is generated from <code>experiments.json</code> when the page loads.
+      </li>
+    </noscript>
+  </ol>
+
+  <p class="empty-state" id="empty-state" hidden>
+    <strong>No experiments yet</strong>
+    Add an entry to <code>experiments.json</code>; <code>README.md</code> lists the fields.
+  </p>
+
+  <footer class="page-footer">
+    <a href="./">Experiments</a>
+    <a href="https://jxb1st.github.io/benchmark-collection/">Benchmarks</a>
+    <a href="https://jxb1st.github.io/co-evolving-panel/">Co-evolving panel</a>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
