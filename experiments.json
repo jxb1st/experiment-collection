@@ -24,12 +24,12 @@
         "title": "Chat mode vs. streaming mode of MiniCPM-o 4.5 on streaming benchmarks",
         "date": "2026-12-13",
         "status": "completed",
-        "summary": "MiniCPM-o 4.5 can answer a video question in one request (chat mode, how OVO-Bench and StreamingBench run a model) or take the frames one by one into a streaming session and then answer. On the same last 120 seconds at one frame per second the two modes score the same: 63.0 and 63.0 on OVO-Bench, 80.0 and 80.2 on StreamingBench, with identical input tokens on every question and identical replies on 98 to 99%.",
+        "summary": "OVO-Bench and StreamingBench are run offline: every question gets its own clip and one request. Run as a stream instead, with one MiniCPM-o 4.5 session per video (each frame fed once, the earlier frames, questions and answers kept in the key-value cache, the oldest dropped past 8,000 tokens), the scores are the same: 63.5 against 63.0 on OVO-Bench and 80.6 against 80.0 on StreamingBench. The answer then comes 0.1 seconds after the question instead of 2.1. Single OVO-Bench tasks move both ways, between +7.5 and −15.0 points.",
         "stats": [
             "2 benchmarks",
             "5,535 questions",
             "1 model",
-            "2 inference modes"
+            "3 ways of running it"
         ],
         "tags": [
             "video",
