@@ -44,11 +44,12 @@
         "title": "One model, two modes: offline and streaming on LVBench",
         "date": "2026-12-16",
         "status": "in-progress",
-        "summary": "Qwen3.5-9B answers the 1,549 LVBench questions in an offline mode and in a streaming mode that keeps the last 61 to 92 seconds of frames and writes a note every 20 seconds. Step 1, offline with 64 frames: offline 43.1, streaming with notes 48.7, without notes 37.4, the question alone 26.3; of the offline mode's 881 wrong answers the stream with notes gets 28.9% right, the question alone 14.5%. Step 2, offline with 2,048 frames: offline 62.6, or 63.7 with the stream's notes; of its 579 wrong answers the stream with notes gets 20.6% right, the question alone 16.4%.",
+        "summary": "Qwen3.5-9B answers the 1,549 LVBench questions in an offline mode and in a streaming mode that keeps the last 61 to 92 seconds of frames and writes a note every 20 seconds. Step 1, against the offline mode with 64 frames: streaming 48.7, offline 43.1. Step 2, against the offline mode with 2,048 frames: streaming 48.7, offline 62.6.",
         "stats": [
             "1 benchmark",
             "1,549 questions",
             "1 model",
+            "2 steps",
             "6 conditions"
         ],
         "tags": [
